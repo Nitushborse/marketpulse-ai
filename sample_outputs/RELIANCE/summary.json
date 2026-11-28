@@ -1,0 +1,115 @@
+{
+  "company": "Reliance Industries Limited",
+  "scrip_code": "500325",
+  "nse_symbol": "RELIANCE",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-30",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf",
+  "tldr": [
+    "Delivered an all-time high consolidated EBITDA of Rs. 62,409 Crores (up 24% YoY) and PAT crossing Rs. 30,000 Crores (up 34% YoY) in Q2 FY27.",
+    "O2C segment outperformed driven by unprecedented energy market tightness, fuel cracks, crude switching, and a wide naphtha-ethane advantage.",
+    "Reliance Retail consciously traded off short-term earnings growth to build scalable digital commerce platforms and dark store infrastructure, impacting margins but showing 42% online grocery growth.",
+    "Jio Platforms reported steady subscriber momentum (542M total) with core 5G and FWA network capex largely behind, leading to healthy cash flow generation.",
+    "New energy complex execution remains on track, with solar module/cell capacities targeting up to 20 GW early next year and meaningful revenue visibility from FY28."
+  ],
+  "management_commentary": [
+    "Management highlighted an exceptionally strong performance in Q2 FY27, driven by structurally tight global energy balances and operational flexibility in the O2C segment.",
+    "In Retail, management views the current period as a strategic investment year in digital commerce, quick commerce, and online infrastructure to secure long-term market leadership.",
+    "Jio Platforms emphasized that mobile and fixed wireless network expansion is yielding robust data consumption (44.2 GB/user/month), supported by tapering capex requirements."
+  ],
+  "guidance": [
+    "New energy earnings and complex revenues are expected to become definitive and visible starting FY 2028.",
+    "Solar module and solar cell capacities target up to 20 GW by early next year.",
+    "Battery BESS facility (pack and container up to 40 GWh) to be commissioned in the next half calendar year, with battery cell ramping up between June and December late next year.",
+    "O2C annualized performance tracking well over an EBITDA of Rs. 80,000 Crores for the year.",
+    "Management maintains its directional target to double retail EBITDA over the next couple of years as online investments become bottom-line accretive."
+  ],
+  "segment_performance": [
+    {
+      "segment": "O2C / Refining & Marketing",
+      "notes": "EBITDA at Rs. 25,203 Crores (up 69% YoY), driven by tight fuel markets, operational flexibility, and higher gasoline, diesel, and jet fuel cracks despite elevated OpEx, freight, and insurance costs."
+    },
+    {
+      "segment": "Digital Services (Jio Platforms)",
+      "notes": "EBITDA 18% higher at ~Rs. 22,200 Crores. Subscriber base reached 542 million with 300 million 5G subscribers and 30 million homes connected."
+    },
+    {
+      "segment": "Reliance Retail",
+      "notes": "Revenue increased 6.4% YoY, while operating EBITDA declined 11% YoY due to strategic investments in quick commerce and online infrastructure. Online grocery grew 42%."
+    },
+    {
+      "segment": "Oil and Gas (E&P)",
+      "notes": "Performance flat to 2% lower YoY; KG-D6 production sustained at about 25 million standard cubic meters with CBM uptrend continuing."
+    },
+    {
+      "segment": "Media (JioStar)",
+      "notes": "Strong digital and television performance with revenues up 28%, EBITDA up 24%, and JioHotstar MAU reaching 440 million."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Consolidated EBITDA",
+      "value": "Rs. 62,409 Crores",
+      "context": "Up 24% YoY, all-time high for a quarter."
+    },
+    {
+      "metric": "Consolidated PAT",
+      "value": "Rs. ~30,000 Crores",
+      "context": "Up 34% YoY."
+    },
+    {
+      "metric": "O2C EBITDA",
+      "value": "Rs. 25,203 Crores",
+      "context": "69% higher YoY."
+    },
+    {
+      "metric": "Jio Platforms Revenue",
+      "value": "Rs. 40,475 Crores",
+      "context": "11.4% YoY increase."
+    },
+    {
+      "metric": "Jio Platforms EBITDA",
+      "value": "Rs. 21,879 Crores",
+      "context": "16.6% YoY increase."
+    },
+    {
+      "metric": "Retail Revenue Growth",
+      "value": "6.4% YoY",
+      "context": "Impacted by festive season shift to Q3 and macro headwinds."
+    },
+    {
+      "metric": "Retail EBITDA (before exceptional items)",
+      "value": "Rs. 6,228 Crores",
+      "context": "EBITDA margin at 7.8% (down 140 bps YoY)."
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Inquired about O2C spread capture improvements and whether capture efficiency and new vessels could push numbers above screen spreads.",
+      "answer": "Management confirmed ethane benefits will increase with new vessels, previous LPG control order restrictions were relaxed, and refining capture improved due to better landed prices and regional swinging.",
+      "asked_by": "Vikash Jain / CLSA"
+    },
+    {
+      "question": "Asked about online grocery growth relative to quick commerce players and the timeline to double retail EBITDA.",
+      "answer": "Management noted online grocery grew 42%-46% and reiterated that the target to double retail EBITDA over two years remains unchanged despite near-term burn.",
+      "asked_by": "Vikash Jain / CLSA"
+    },
+    {
+      "question": "Inquired about the normalization timeline for impacted Middle East and Russia refining capacity and sourcing flexibility.",
+      "answer": "Estimated normalization at 6 to 9 months in a best-case scenario with high uncertainty, managed via dynamic sourcing swinging between East and West of Suez.",
+      "asked_by": "Probal Sen / ICICI Securities"
+    }
+  ],
+  "risks": [
+    "Macro headwinds including 2-year high inflation, currency depreciation, and monsoon deficits impacting discretionary and agri-demand.",
+    "Intense quick commerce competition requiring margin investments, discounting, and heavy customer acquisition costs.",
+    "Elevated OpEx in O2C due to high crude premiums, surge in freight rates, and insurance costs.",
+    "Geopolitical uncertainties and attacks near the Strait of Hormuz impacting crude shipping, LNG offtake, and refining capacity.",
+    "Structural demand shifts in China toward electric vehicles and LNG-powered trucks."
+  ],
+  "management_tone": "Bullish",
+  "deduplication_key": "NSE:106838897",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-27T17:04:53.957005+00:00"
+}

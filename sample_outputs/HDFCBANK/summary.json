@@ -1,0 +1,142 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-17",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf",
+  "tldr": [
+    "Q2 FY27 net interest margins (NIMs) are viewed as having reached their bottom, with an upward trajectory expected from Q3 onwards driven by floating rate repricing and retail/MSME growth.",
+    "Total AUM grew 15.3% YoY, supported by robust growth in MSME/mid-market (23.5% YoY) and retail disbursements crossing ₹90,000 crores.",
+    "Leadership transition announced as Sashidhar Jagdishan completes his tenure, with Anup Bagchi taking over as the new MD & CEO, and Kaizad Bharucha announcing early retirement.",
+    "Draft insurance norms proposing steep commission cuts pose a potential headwinds to bancassurance income, though mitigants like higher persistency and volume are being evaluated."
+  ],
+  "management_commentary": [
+    "Better-than-anticipated Q2 FY27 GDP growth alongside robust retail consumption, with passenger vehicle and 2-wheeler sales growing over 30% and consumer durables up 11% YoY.",
+    "Operating efficiencies improved significantly, with turnaround times for product deliveries down 10%-15% and customer service delivery TATs down 30% through daily frontline rigor and AI tools.",
+    "Leadership transition: Sashidhar Jagdishan steps down after 6 years as MD & CEO, welcoming Anup Bagchi as the new leader who will present strategic plans in about a month.",
+    "Headcount growth has maintained a 10% CAGR over the last 5-6 years against high-teens volume growth (18%-19%), demonstrating long-term productivity gains."
+  ],
+  "guidance": [
+    "NIMs are positioned for an upward trajectory from Q3 onwards, viewed as bottoming out in Q2.",
+    "LCR target operating band is set between 110% and 120%, with a preference to operate around the middle at 115%.",
+    "Employee headcount is projected to remain relatively flat in the near term while transitioning personnel toward frontline roles."
+  ],
+  "segment_performance": [
+    {
+      "segment": "Retail Assets (ex-agri)",
+      "notes": "September 2026 annual EOP loan growth reached 11.2%, up from 9.1% in June 2026 and 7.4% in March 2026."
+    },
+    {
+      "segment": "MSME and Mid-Market",
+      "notes": "September 2026 EOP loan growth stood at 23.5% YoY, supported by leadership in ECLGS 5.0 disbursals."
+    },
+    {
+      "segment": "Credit Cards",
+      "notes": "New issuances reached 1.4 million, registering a growth of nearly 19% QoQ."
+    },
+    {
+      "segment": "Corporate Book",
+      "notes": "Grew 2.8% sequentially and 16.4% year-on-year, managed through a balanced mix of working capital, term loans, and project finance."
+    },
+    {
+      "segment": "Agriculture Book",
+      "notes": "Agri book growth moderated to single-digit growth amid stable asset quality despite erratic monsoons."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Deposit Growth",
+      "value": "18.8% YoY reported",
+      "context": "Inclusive of a 4% lift from the special FCNR(B) window; total deposit growth of ₹1.57 trillion in Q2."
+    },
+    {
+      "metric": "Total AUM Growth",
+      "value": "15.3% YoY",
+      "context": "Includes a 1.9% impact from FCNR(B) leverage."
+    },
+    {
+      "metric": "Retail Disbursements",
+      "value": "₹90,000+ crores",
+      "context": "Compared to ₹76,000 crores in Q1 FY27."
+    },
+    {
+      "metric": "MSME / Business Banking Growth",
+      "value": "23.5% to 28% YoY",
+      "context": "Reflects strong performance across business banking and MSME segments."
+    },
+    {
+      "metric": "Asset Quality (GNPA)",
+      "value": "1.11%",
+      "context": "13 basis points lower YoY."
+    },
+    {
+      "metric": "Credit Costs",
+      "value": "44 bps",
+      "context": "Stable credit performance supported by a benign credit environment."
+    },
+    {
+      "metric": "Return on Assets (ROA)",
+      "value": "1.8%",
+      "context": "Reported for the quarter."
+    },
+    {
+      "metric": "Cost of Funds",
+      "value": "4.4%",
+      "context": "Flat quarter-to-quarter."
+    },
+    {
+      "metric": "Liquidity Coverage Ratio (LCR)",
+      "value": "113%",
+      "context": "Within the desired operating band of 110% to 120%."
+    },
+    {
+      "metric": "Floating Rate Book",
+      "value": "~70% of total loans",
+      "context": "Primarily repo-linked, providing a tailwind during rate cycles."
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Why is HDFC Bank's margin decline similar to other players despite a low base, and when will margins bottom out?",
+      "answer": "Management explained the back-book effect in retail (where 20%-30% of the book runs off annually), which will reverse over the next two quarters as high-yielding retail and MSME volumes grow. Q2 was identified as the margin bottom, with floating rate repricing acting as a tailwind.",
+      "asked_by": "Kunal Shah (Citi) & Parag Thakkar (Fort Capital)"
+    },
+    {
+      "question": "How do large one-off outflows and an LCR of 113% impact loan growth and liquidity deployment?",
+      "answer": "Management noted that large, planned and unplanned one-off outflows necessitated non-retail deposits with lesser LCR cover, but overall liquidity remains comfortable. The bank targets an LCR operating band of 110%-120% (around 115%) to support continued credit expansion.",
+      "asked_by": "Nitin Aggarwal & Ankit Bihani (Nomura)"
+    },
+    {
+      "question": "What is the expected impact of the draft insurance norms on bancassurance income, and what are the mitigants?",
+      "answer": "Management stated that the proposed commission rate cuts are steep and have a high potential impact. Mitigations include driving higher persistency, reducing end-consumer insurance costs to boost volumes, and adjusting internal cost and variable structures.",
+      "asked_by": "Ankit Bihani (Nomura)"
+    },
+    {
+      "question": "What is the strategy regarding the MCLR-priced book compared to peers?",
+      "answer": "Management clarified that the MCLR-priced portion of the loan book is a minuscule single-digit percentage of the total book, as ~70% of the book is floating rate (largely repo-linked).",
+      "asked_by": "Piran Engineer (CITIC Securities)"
+    },
+    {
+      "question": "How is the bank addressing the Priority Sector Lending (PSL) shortfall, particularly in small and marginal farmers (SMF)?",
+      "answer": "The bank achieves an aggregate PSL level of ~50% but faces a structural scarcity and high cost of availability for SMF assets in the last two miles, which the bank actively manages by purchasing eligible assets from the market.",
+      "asked_by": "Ankit Bihani (Nomura)"
+    },
+    {
+      "question": "What are the expectations for manpower additions and operating leverage moving forward?",
+      "answer": "Headcount growth is projected to remain relatively flat in the near term while shifting internal personnel toward frontline customer-facing roles. Technology and AI adoption will reduce back-end capacity requirements, building on a historical 10% headcount CAGR against high-teens volume growth.",
+      "asked_by": "Nitin Aggarwal (Motilal Oswal)"
+    }
+  ],
+  "risks": [
+    "Large one-off outflows (planned and unplanned) impacting short-term LCR coverage and retail deposit mix proportions.",
+    "Draft insurance norms proposing steep cuts in commission rates, posing a high-impact risk to fee income from bancassurance.",
+    "Scarcity and high cost of small and marginal farmer (SMF) PSL assets creating a persistent sub-category shortfall.",
+    "Monsoon shortfalls and non-uniformity across certain regions presenting potential localized stress for the agriculture sector."
+  ],
+  "management_tone": "Cautiously Optimistic",
+  "deduplication_key": "NSE:106827180",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-27T17:45:04.776053+00:00"
+}

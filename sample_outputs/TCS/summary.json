@@ -1,0 +1,137 @@
+{
+  "company": "Tata Consultancy Services Limited",
+  "scrip_code": "532540",
+  "nse_symbol": "TCS",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-08",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_14102026155941_SEInt14102026_signed.pdf",
+  "tldr": [
+    "Q2 FY27 revenue reached ₹73,188 crore, up 1.3% sequentially and 11.2% YoY (0.5% QoQ and 2.8% YoY in constant currency).",
+    "Operating margin remained stable sequentially at 24%, while net margin stood at 19%.",
+    "Annualized AI revenue crossed $3.1 billion, growing 19% this quarter and now representing over 10% of total revenue.",
+    "Order book (TCV) for the quarter came in at US$9.6 billion, excluding major strategic wins like Porsche/MHP and Best Buy.",
+    "Long-term margin aspiration remains at 26%-28%, though near-term margins face headwinds from ecosystem investments and the MHP acquisition (~50 bps impact)."
+  ],
+  "management_commentary": [
+    "Demand environment remains selective and uneven, with discretionary programs lacking near-term value facing strict scrutiny.",
+    "AI is rapidly scaling, driving enterprise system transformations through agentic control planes, process mining, and implementation acceleration.",
+    "Committed to long-term profitable growth while prioritizing investments in strategic partnerships, M&A initiatives, niche talent, and higher bench capacity.",
+    "International markets showed sequential growth led by the UK, North America, and Continental Europe, whereas regional markets (India) experienced temporary project deferrals."
+  ],
+  "guidance": [
+    "No specific quarterly or annual revenue/earnings guidance provided as per company policy.",
+    "Long-term margin band aspiration maintained at 26% to 28%.",
+    "Acquisition-related dilution from MHP is expected to impact H2 margins by approximately 50 basis points.",
+    "Normal furlough seasonality and ongoing ecosystem investments expected in H2."
+  ],
+  "segment_performance": [
+    {
+      "segment": "BFSI",
+      "notes": "Grew 2.5% QoQ and 3.9% YoY in constant currency; strongest large vertical with broad-based momentum across banking, capital markets, and insurance."
+    },
+    {
+      "segment": "Manufacturing",
+      "notes": "Grew 3.1% QoQ and 4.2% YoY in constant currency, supported by rising demand in factory automation, engineering productivity, and industrial AI."
+    },
+    {
+      "segment": "Technology and Services",
+      "notes": "Grew 3.1% QoQ and 4.8% YoY in constant currency, driven by enterprise software, tech products, and cloud modernization."
+    },
+    {
+      "segment": "Life Sciences and Healthcare",
+      "notes": "Grew 0.3% QoQ with stable demand in compliance, clinical/research platforms, and AI-enabled drug discovery."
+    },
+    {
+      "segment": "Consumer Business",
+      "notes": "Declined 0.7% QoQ and 1.0% YoY due to sensitivity towards inflation, energy costs, and selective discretionary spending."
+    },
+    {
+      "segment": "Energy, Resources, and Utilities",
+      "notes": "Declined 0.5% QoQ, though grid modernization, resilience, and cybersecurity remain key focal points."
+    },
+    {
+      "segment": "Regional Markets / India",
+      "notes": "India revenue declined ~10% YoY due to project deferrals, though management expects these to be reinstated in subsequent quarters."
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Revenue (INR)",
+      "value": "₹73,188 crore",
+      "context": "Up 1.3% sequentially and 11.2% YoY"
+    },
+    {
+      "metric": "Revenue (USD)",
+      "value": "$7,642 million",
+      "context": "Up 20 bps QoQ and 2.4% YoY"
+    },
+    {
+      "metric": "Constant Currency Growth",
+      "value": "0.5% QoQ, 2.8% YoY",
+      "context": "International revenue grew 1.2% QoQ"
+    },
+    {
+      "metric": "Operating Margin",
+      "value": "24%",
+      "context": "Stable sequentially"
+    },
+    {
+      "metric": "Net Margin",
+      "value": "19%",
+      "context": "For Q2 FY27"
+    },
+    {
+      "metric": "TCV (Order Book)",
+      "value": "US$9.6 billion",
+      "context": "Excludes Porsche and Best Buy deals"
+    },
+    {
+      "metric": "Annualized AI Revenue",
+      "value": "$3.1 billion",
+      "context": "Crossed 10% of overall revenue, growing 19% this quarter"
+    },
+    {
+      "metric": "LTM Attrition (IT Services)",
+      "value": "13.3%",
+      "context": "Reduced by 30 bps sequentially"
+    },
+    {
+      "metric": "Cash Conversion",
+      "value": "102.2%",
+      "context": "Of net income"
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "Will international business momentum continue, and are AI deflation impacts offset by AI opportunities?",
+      "answer": "Medium-term growth momentum is expected to continue based on TCV, pipeline, and client conversations. AI deflation from productivity is counterbalanced by modernization and fast-growing AI revenues.",
+      "asked_by": "Sudheer Guntupalli / Kotak Mahindra Asset Management"
+    },
+    {
+      "question": "What caused the India revenue decline (~10%), and are client metric band drops correlated?",
+      "answer": "India drop was due to project deferrals with no structural issues, expected to be reinstated later. Client metric band drops were driven by specific account movements and currency exchange impacts pushing accounts below the $100M threshold.",
+      "asked_by": "Ravi Menon / Axis Capital"
+    },
+    {
+      "question": "Can you quantify the structural vs temporary margin declines and the impact of delivery cost inflation?",
+      "answer": "Subcontracting and third-party expenses directly reflect on gross margins, while SG&A-linked investments support future growth. Long-term margin aspiration remains 26%-28% while near-term priority is on growth investments.",
+      "asked_by": "Ruchi Mukhija / ICICI Securities"
+    },
+    {
+      "question": "Are large strategic deals like Best Buy and MHP focused on short-term margin dilution via productivity?",
+      "answer": "These deals are driven by AI-first enterprise transformations, building capabilities, and domain expansion rather than solely focusing on cost productivity.",
+      "asked_by": "Rishi Jhunjhunwala / IIFL"
+    }
+  ],
+  "risks": [
+    "Demand environment remains selective and uneven with continued scrutiny on discretionary budgets.",
+    "Macro headwinds and inflation impacting consumer products, retail, and travel/hospitality spending.",
+    "Margin headwinds from MHP acquisition dilution (~50 bps impact), normal H2 furloughs, and frontloaded ecosystem investments.",
+    "Volatility, lumpy deliveries, and deal deferrals within regional and India markets."
+  ],
+  "management_tone": "Cautiously Optimistic",
+  "deduplication_key": "NSE:106817267",
+  "model_used": "gemini-3.5-flash-lite",
+  "generated_at": "2026-11-27T17:05:40.834255+00:00"
+}
